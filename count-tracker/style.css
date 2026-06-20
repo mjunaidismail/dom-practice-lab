@@ -1,0 +1,19 @@
+p{
+    text-align: center;
+    padding: 30px;
+    background-color: royalblue;
+    color: white;
+    font-size: 48px;
+}
+
+button{
+    padding: 15px 25px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+.container{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
